@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | Sow'N Spaces Architecture</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#42d411",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .map-container iframe {
+            filter: grayscale(1) invert(0) contrast(1.1);
+        }
+        .dark .map-container iframe {
+            filter: grayscale(1) invert(0.9) contrast(1.1);
+        }.header-nav-link {
+            @apply text-[#152210] dark:text-white text-[15px] font-medium transition-colors hover:text-primary;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-background-dark dark:text-white antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-black/5 dark:border-white/5">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<a class="flex items-center gap-3 group" href="/">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white transition-transform group-hover:scale-105">
+<span class="material-symbols-outlined text-2xl font-bold">architecture</span>
+</div>
+<span class="text-xl font-bold tracking-tight">Sow'N Spaces</span>
+</a>
+<nav class="hidden md:flex items-center gap-10">
+<a class="header-nav-link" href="#">Home</a>
+<a class="header-nav-link" href="#">Services</a>
+<a class="header-nav-link" href="#">Portfolio</a>
+<a class="header-nav-link" href="#">About</a>
+<a class="text-primary text-[15px] font-bold" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-opacity-90 text-background-dark px-6 py-2.5 rounded-xl font-bold text-sm transition-all shadow-sm">
+                        Get a Quote
+                    </button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="max-w-7xl mx-auto px-6 pt-16 pb-12 text-center">
+<h1 class="text-4xl md:text-6xl font-black tracking-tight mb-6">Let's build something <span class="text-primary">extraordinary</span></h1>
+<p class="text-background-dark/60 dark:text-white/60 text-lg md:text-xl max-w-2xl mx-auto">
+                    Whether it's a dream home or a flagship workspace, our team is ready to bring your architectural vision to life.
+                </p>
+</section>
+<section class="max-w-7xl mx-auto px-6 py-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-7">
+<div class="bg-white dark:bg-white/5 p-8 md:p-12 rounded-[2rem] border border-black/5 dark:border-white/5 shadow-2xl shadow-black/5">
+<div class="mb-10">
+<h2 class="text-3xl font-bold mb-2">Send us a message</h2>
+<p class="text-background-dark/60 dark:text-white/60">We'll get back to you within 24 hours.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">Full Name</label>
+<input class="w-full bg-background-light dark:bg-white/5 border-transparent focus:border-primary focus:ring-primary rounded-xl px-5 py-4 transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">Email Address</label>
+<input class="w-full bg-background-light dark:bg-white/5 border-transparent focus:border-primary focus:ring-primary rounded-xl px-5 py-4 transition-all" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">Project Type</label>
+<select class="w-full bg-background-light dark:bg-white/5 border-transparent focus:border-primary focus:ring-primary rounded-xl px-5 py-4 transition-all appearance-none">
+<option>Residential Architecture</option>
+<option>Commercial Interior</option>
+<option>Sustainable Renovation</option>
+<option>Landscape Design</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">Your Message</label>
+<textarea class="w-full bg-background-light dark:bg-white/5 border-transparent focus:border-primary focus:ring-primary rounded-xl px-5 py-4 transition-all resize-none" placeholder="Tell us about your space, your goals, and your timeline..." rows="5"></textarea>
+</div>
+<button class="w-full bg-primary hover:brightness-105 text-background-dark font-bold py-5 rounded-2xl transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2 group" type="submit">
+<span>Send Message</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">send</span>
+</button>
+</form>
+</div>
+</div>
+<div class="lg:col-span-5 space-y-12">
+<div class="space-y-8">
+<div class="flex gap-6 group">
+<div class="size-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-2xl">location_on</span>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-1">Our Studio</h3>
+<p class="text-background-dark/60 dark:text-white/60 leading-relaxed">
+                                        123 Design District, Suite 456<br/>San Francisco, CA 94103
+                                    </p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<div class="size-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-2xl">mail</span>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-1">Email Us</h3>
+<p class="text-background-dark/60 dark:text-white/60">
+                                        hello@sownspaces.design<br/>inquiry@sownspaces.design
+                                    </p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<div class="size-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-2xl">chat</span>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-1">Call or WhatsApp</h3>
+<p class="text-background-dark/60 dark:text-white/60 mb-2">
+                                        +1 (555) 000-1234
+                                    </p>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:underline" href="#">
+                                        Chat on WhatsApp <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<div class="map-container relative h-[350px] w-full rounded-[2rem] overflow-hidden border border-black/5 dark:border-white/5 shadow-lg group">
+<iframe allowfullscreen="" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.013532393284!2d-122.40391492345097!3d37.7780004126131!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858079a400f917%3A0xc023c713b18d2621!2s888%20Brannan%20St%2C%20San%20Francisco%2C%20CA%2094103%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" style="border:0;" width="100%"></iframe>
+<div class="absolute inset-0 pointer-events-none flex items-center justify-center">
+<div class="bg-primary text-background-dark p-3 rounded-2xl shadow-xl shadow-primary/40 animate-bounce">
+<span class="material-symbols-outlined text-3xl font-bold">architecture</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-6 py-20">
+<div class="bg-primary/5 dark:bg-primary/[0.03] border border-primary/20 rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="text-3xl md:text-5xl font-black mb-6">Ready to start your journey?</h2>
+<p class="text-background-dark/70 dark:text-white/70 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+                            Book a free 30-minute discovery call with our lead architects to discuss your project feasibility and vision.
+                        </p>
+<button class="bg-primary hover:brightness-105 text-background-dark font-bold px-10 py-5 rounded-2xl transition-all shadow-xl shadow-primary/20 flex items-center justify-center gap-3 mx-auto">
+<span class="material-symbols-outlined">calendar_month</span>
+                            Schedule Consultation
+                        </button>
+</div>
+<div class="absolute -top-24 -right-24 size-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 size-64 bg-primary/10 rounded-full blur-3xl"></div>
+</div>
+</section>
+</main>
+<footer class="bg-white dark:bg-background-dark border-t border-black/5 dark:border-white/5 pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-8 mb-16">
+<div class="lg:col-span-2 space-y-6">
+<a class="flex items-center gap-3" href="/">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-2xl font-bold">architecture</span>
+</div>
+<span class="text-xl font-bold tracking-tight">Sow'N Spaces</span>
+</a>
+<p class="text-background-dark/60 dark:text-white/60 max-w-sm leading-relaxed">
+                            Crafting purposeful environments that inspire and endure. Leading architecture and interior design firm based in San Francisco.
+                        </p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-background-light dark:bg-white/5 flex items-center justify-center text-background-dark/60 dark:text-white/60 hover:text-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="size-10 rounded-full bg-background-light dark:bg-white/5 flex items-center justify-center text-background-dark/60 dark:text-white/60 hover:text-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold">Services</h4>
+<ul class="space-y-3">
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Residential Architecture</a></li>
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Commercial Interior</a></li>
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Sustainable Design</a></li>
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Renovations</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold">Company</h4>
+<ul class="space-y-3">
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">About Our Studio</a></li>
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Our Portfolio</a></li>
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Design Process</a></li>
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold">Legal</h4>
+<ul class="space-y-3">
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-sm opacity-60 hover:text-primary transition-colors" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-10 border-t border-black/5 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs opacity-40">© 2024 Sow'N Spaces Architecture &amp; Design. All rights reserved.</p>
+<div class="flex gap-8">
+<span class="text-xs font-bold opacity-40 tracking-widest uppercase">Member of AIA</span>
+<span class="text-xs font-bold opacity-40 tracking-widest uppercase">LEED Certified</span>
+</div>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

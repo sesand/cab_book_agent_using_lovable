@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Sow'N Spaces | Architecture &amp; Interior Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#42d411",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .wood-accent {
+            border-bottom: 3px solid #8B5E3C;
+            width: 80px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111b0d] dark:text-white transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#eaf3e7] dark:border-[#2a3d24] px-10 py-3 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-[#111b0d] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Sow'N Spaces</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#111b0d] dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-[#111b0d] dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-[#111b0d] dark:text-primary text-sm font-bold border-b-2 border-primary" href="#">About</a>
+<a class="text-[#111b0d] dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Get a Quote</span>
+</button>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="px-10 @container">
+<div class="max-w-[1200px] mx-auto py-16 flex flex-col gap-6 @[864px]:flex-row-reverse items-center">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-2xl @[864px]:w-1/2" data-alt="Modern architectural structure with natural light" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB239Pk0m6-a2gNH5f4zcFTX3cPTz0lgcxV5mATxWS74FaR1qlK2lWjZeeUBifTzZY6H_s0Yk5SExbCVTiB6XqwdH2kvMm8p0oZ9iSgy9VQETZxv5CNiMx3yTnjjGbv6ptiASdfBWwsm9rs7j5JlyxvoErXvBSEav07fBKFhL5cmHj8OxYDX1Lf4Gjb37BLz3hdDmq7m54z71lohC4O8Y1NNctbqk6s04JPqrg8pKq7s5SGweK7KJDPt82tc0yuQQhyRbRXXb6XwQ");'></div>
+<div class="flex flex-col gap-6 @[864px]:w-1/2 @[864px]:pr-16">
+<div class="flex flex-col gap-4">
+<div class="wood-accent mb-2"></div>
+<h1 class="text-[#111b0d] dark:text-white text-5xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl">
+                                    The Story Behind Every Space.
+                                </h1>
+<p class="text-[#5f9a4c] dark:text-[#a3d491] text-lg font-medium max-w-[500px]">
+                                    We don't just build structures; we sow the seeds of dreams and cultivate them into living masterpieces.
+                                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Founder's Vision Section -->
+<section class="bg-white dark:bg-[#1c2e15] py-20">
+<div class="max-w-[1200px] mx-auto px-10">
+<div class="wood-accent mb-10"></div>
+<h2 class="text-[#111b0d] dark:text-white text-3xl font-bold mb-12">The Visionary Behind the Spaces</h2>
+<div class="flex flex-col @[520px]:flex-row gap-8 items-start">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-xl min-h-64 w-64 shadow-lg shrink-0" data-alt="Professional portrait of lead architect" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEIGbpZAj0ifxWng8IGVPxK4yeqKxMm0ifUEHRYe_LyeEsEewLiL545vhMpDYzNN9Vb5OorjLQc6euBbLvlDgr-krp6dS02Si5EZC-L1-T07NN6T_b4KMRnjMLCGhlxOpx3Q1iTz8_1bYEXXzeTOZKL0b-2pkYid6_hto0SIKqSAYFDRSkch9JAbn41cqfFIhLkWXvDxP7tBxKBedUrmdyI904QFTlvX0pB9kHOjueL2kPuFwYTkyavVsXd3lLaTHH5rIVS6LJgg");'></div>
+<div class="flex flex-col justify-center gap-4">
+<p class="text-[#111b0d] dark:text-white text-2xl font-bold leading-tight">Our Founder's Philosophy</p>
+<p class="text-[#5f9a4c] dark:text-[#a3d491] text-lg leading-relaxed max-w-[700px]">
+                                    "I believe that architecture is a silent language. It speaks of culture, aspiration, and the human spirit. At Sow'N Spaces, we listen to our clients' stories and translate them into physical forms that inspire and endure."
+                                </p>
+<div class="flex flex-col border-l-2 border-primary pl-4 py-1">
+<span class="text-[#111b0d] dark:text-white font-bold">Julian Sterling</span>
+<span class="text-[#5f9a4c] dark:text-[#a3d491] text-sm">Lead Architect &amp; Founder</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- High-Pressure Performance Section -->
+<section class="py-20 bg-background-light dark:bg-background-dark">
+<div class="max-w-[1200px] mx-auto px-10">
+<div class="grid @[864px]:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<div class="wood-accent"></div>
+<h2 class="text-[#111b0d] dark:text-white text-4xl font-black tracking-tight">Precision Under Pressure</h2>
+<p class="text-[#5f9a4c] dark:text-[#a3d491] text-lg leading-relaxed">
+                                    In the world of luxury design, time is as precious as the materials we use. We specialize in high-stakes projects where tight deadlines and complex requirements demand nothing less than perfection.
+                                </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-6 rounded-lg bg-white dark:bg-[#1c2e15] border border-[#d5e7cf] dark:border-[#2a3d24]">
+<p class="text-3xl font-black text-primary mb-1">150+</p>
+<p class="text-sm text-[#111b0d] dark:text-white font-medium uppercase tracking-wider">Projects Delivered</p>
+</div>
+<div class="p-6 rounded-lg bg-white dark:bg-[#1c2e15] border border-[#d5e7cf] dark:border-[#2a3d24]">
+<p class="text-3xl font-black text-primary mb-1">0</p>
+<p class="text-sm text-[#111b0d] dark:text-white font-medium uppercase tracking-wider">Missed Deadlines</p>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="rounded-xl overflow-hidden aspect-video shadow-2xl" data-alt="Architectural technical drawings and site planning" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2wChrw_baJkJfdgPJxnXaeyz05pHetPIrZIqu-Yk6vABY8t-1LdWvBjOIF86jnvSDwnflsmSMLtIWzQgOjFSCZqDjYr6AjfQcYw3x_C35OrsDaMuS1WEdStJ6_IfDMw9YrvEA2MAFrJiNQgqyw1So-_warfM8Vh6B6QOgjc_SY7-88ampZYa_Zg3WBMPGs8e8V5ZGUZZDuuacYOygk-jnvTIBcEkpxtZjjqvK7EUe7C3CAOGeVoOW58pivy-v0cfcY219Objgdg"); background-size: cover; background-position: center;'></div>
+<div class="absolute -bottom-6 -left-6 bg-primary text-white p-6 rounded-lg shadow-xl hidden @[480px]:block">
+<p class="text-sm font-bold uppercase tracking-widest opacity-80 mb-2">Service Standard</p>
+<p class="text-xl font-bold">Uncompromising Quality,<br/>Unmatched Speed.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values Section -->
+<section class="bg-white dark:bg-[#1c2e15] py-20">
+<div class="max-w-[1200px] mx-auto px-10">
+<div class="flex flex-col gap-12 @container">
+<div class="flex flex-col gap-4 text-center items-center">
+<div class="wood-accent"></div>
+<h2 class="text-[#111b0d] dark:text-white tracking-light text-4xl font-black leading-tight max-w-[720px]">
+                                    Our Core Values
+                                </h2>
+<p class="text-[#5f9a4c] dark:text-[#a3d491] text-lg font-normal leading-normal max-w-[600px]">
+                                    Rooted in excellence, our philosophy guides every sketch and every structure we build.
+                                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Value 1 -->
+<div class="flex flex-col gap-6 rounded-xl border border-[#d5e7cf] dark:border-[#2a3d24] bg-background-light dark:bg-background-dark p-8 hover:shadow-lg transition-shadow">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">auto_awesome</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-[#111b0d] dark:text-white text-xl font-bold leading-tight">Timeless Aesthetics</h3>
+<p class="text-[#5f9a4c] dark:text-[#a3d491] text-base leading-relaxed">Designs that transcend fleeting trends and stand as enduring testaments to beauty and function.</p>
+</div>
+</div>
+<!-- Value 2 -->
+<div class="flex flex-col gap-6 rounded-xl border border-[#d5e7cf] dark:border-[#2a3d24] bg-background-light dark:bg-background-dark p-8 hover:shadow-lg transition-shadow">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">view_in_ar</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-[#111b0d] dark:text-white text-xl font-bold leading-tight">Functional Innovation</h3>
+<p class="text-[#5f9a4c] dark:text-[#a3d491] text-base leading-relaxed">Pushing boundaries of space utilization using cutting-edge materials and intelligent structural engineering.</p>
+</div>
+</div>
+<!-- Value 3 -->
+<div class="flex flex-col gap-6 rounded-xl border border-[#d5e7cf] dark:border-[#2a3d24] bg-background-light dark:bg-background-dark p-8 hover:shadow-lg transition-shadow">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">groups</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-[#111b0d] dark:text-white text-xl font-bold leading-tight">Client-Centricity</h3>
+<p class="text-[#5f9a4c] dark:text-[#a3d491] text-base leading-relaxed">Your vision is our blueprint. We ensure every detail reflects your unique lifestyle and personality.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-background-dark border-t border-[#eaf3e7] dark:border-[#2a3d24] py-12 px-10">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-[#111b0d] dark:text-white text-lg font-bold">Sow'N Spaces</h2>
+</div>
+<p class="text-sm text-[#5f9a4c] dark:text-[#a3d491]">© 2024 Sow'N Spaces. Architecture &amp; Interior Design. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-[#111b0d] dark:text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-[#111b0d] dark:text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

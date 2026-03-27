@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Sow'N Spaces Architecture &amp; Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#42d411",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111b0d] dark:text-white transition-colors duration-300">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-solid border-[#eaf3e7] dark:border-[#2a3d24]">
+<div class="max-w-[1280px] mx-auto px-4 lg:px-10 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Sow'N Spaces</h2>
+</div>
+<div class="flex items-center gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-sm font-medium text-primary transition-colors underline underline-offset-8" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Process</a>
+</nav>
+<button class="bg-primary text-[#111b0d] px-6 py-2.5 rounded-lg text-sm font-bold hover:opacity-90 transition-opacity shadow-sm">
+                Get a Quote
+            </button>
+</div>
+</div>
+</header>
+<main>
+<section class="max-w-[1280px] mx-auto px-4 md:px-10 pt-16 pb-12">
+<div class="max-w-[800px]">
+<span class="text-primary font-bold tracking-widest text-xs uppercase mb-4 block">Tailored Excellence</span>
+<h1 class="text-4xl md:text-6xl font-black leading-tight tracking-[-0.033em] mb-6">
+                Our Services
+            </h1>
+<p class="text-lg md:text-xl opacity-80 leading-relaxed">
+                We blend architectural precision with interior elegance to create spaces that inspire. Our process is designed to bridge the gap between your vision and a lived-in reality.
+            </p>
+</div>
+</section>
+<section class="max-w-[1280px] mx-auto px-4 md:px-10 py-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group flex flex-col gap-6 rounded-2xl border border-[#d5e7cf] dark:border-[#2a3d24] bg-white dark:bg-[#1c2e17] p-10 shadow-sm hover:shadow-xl hover:border-primary/30 transition-all duration-300">
+<div class="bg-primary/10 text-primary w-14 h-14 rounded-xl flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">home</span>
+</div>
+<div class="flex flex-col gap-4 flex-grow">
+<h3 class="text-2xl font-bold leading-tight">Residential Design</h3>
+<p class="opacity-70 text-base leading-relaxed">
+                        Crafting bespoke homes that mirror your lifestyle. From modern minimalism to timeless luxury, we focus on sustainable and comfortable living.
+                    </p>
+<div class="pt-4 mt-auto">
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="#portfolio-residential">
+                            Learn More 
+                            <span class="material-symbols-outlined text-xl">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-6 rounded-2xl border border-[#d5e7cf] dark:border-[#2a3d24] bg-white dark:bg-[#1c2e17] p-10 shadow-sm hover:shadow-xl hover:border-primary/30 transition-all duration-300">
+<div class="bg-primary/10 text-primary w-14 h-14 rounded-xl flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">corporate_fare</span>
+</div>
+<div class="flex flex-col gap-4 flex-grow">
+<h3 class="text-2xl font-bold leading-tight">Commercial Architecture</h3>
+<p class="opacity-70 text-base leading-relaxed">
+                        Empowering brands through physical space. We design offices, retail hubs, and hospitality venues that drive productivity and engagement.
+                    </p>
+<div class="pt-4 mt-auto">
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="#portfolio-commercial">
+                            Learn More 
+                            <span class="material-symbols-outlined text-xl">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-6 rounded-2xl border border-[#d5e7cf] dark:border-[#2a3d24] bg-white dark:bg-[#1c2e17] p-10 shadow-sm hover:shadow-xl hover:border-primary/30 transition-all duration-300">
+<div class="bg-primary/10 text-primary w-14 h-14 rounded-xl flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">brush</span>
+</div>
+<div class="flex flex-col gap-4 flex-grow">
+<h3 class="text-2xl font-bold leading-tight">Renovation &amp; Restoration</h3>
+<p class="opacity-70 text-base leading-relaxed">
+                        Revitalizing existing structures with modern functionality while preserving their historical essence and structural integrity.
+                    </p>
+<div class="pt-4 mt-auto">
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="#portfolio-renovation">
+                            Learn More 
+                            <span class="material-symbols-outlined text-xl">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1280px] mx-auto px-4 md:px-10 py-16">
+<div class="flex flex-col gap-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[#eaf3e7] dark:border-[#2a3d24] pb-8">
+<div>
+<h2 class="text-3xl font-bold leading-tight tracking-[-0.015em] mb-2">Relevant Portfolio Items</h2>
+<p class="opacity-60 text-sm">See how we've applied our services across different sectors.</p>
+</div>
+<a class="text-primary font-bold text-sm hover:underline flex items-center gap-1" href="#">
+                    View All Projects <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="group relative overflow-hidden rounded-xl bg-gray-100 aspect-[16/10]" id="portfolio-residential">
+<img alt="The Oak Residence" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGGmBMA6lz30WJXV9qrBBID2TqRaGcDQCZ5Ei193w5axLXhMXjSC9X16ZXWFTRJtdqZ-DlrWRBqIaJF0TmrmMiwGRTLGECmlxLb3SAyB-OZ2YC_HTfqtAzQHG4zn5L5Rl81hfNgR20m6YqKSxnISUNZKgrK4L6rTo9z-6fcdQ_-h5TNmIq-RWrTDr-TGRm3Q3S2OLrY43XFg2cdJijrrMgo1iIV7FvsubKRfbvEwGH4g1VGz8rnKDOZHvaJ37A66qvatAyqyYALg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+<span class="text-primary text-[10px] font-bold uppercase tracking-widest mb-1">Residential</span>
+<h4 class="text-white text-xl font-bold">The Oak Residence</h4>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-gray-100 aspect-[16/10]" id="portfolio-commercial">
+<img alt="Lumina Office Hub" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCE7HxONhrmpEyNLTbEMNG-VsVQ8QOaWw9hjpRuAXdb2THSlFglDJ4HBHGgW3WG5RGdQh7apZjHhhrpg7MfhpsqDv_N0loIX3mOBR8qW_OmFImPingIM-1uyw2djXg35h2wm_WR-8htZbMdZ16p2KPzkV6YHdH1gVn_G18FSl0NnSyOTXd2naofPwOoCQrtUAWZVsecdmmNygaVriTiTzvV6fplJFmm_C7suNiHWQPUMIt3u4vxy322P6VIc-NH5ylUfqXx9rsKw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+<span class="text-primary text-[10px] font-bold uppercase tracking-widest mb-1">Commercial</span>
+<h4 class="text-white text-xl font-bold">Lumina Office Hub</h4>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-gray-100 aspect-[16/10]" id="portfolio-renovation">
+<img alt="Heritage Loft" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOBneb3hEeRs4mlZwRhpwz1p4qy9XXNTAVJa9QMO5RWjMe8vmJKSIWUMLJHN7LfzUqlY21iVxJJxK1T644-86jKnAWcRdr33R4XU2H_c0rYJgp3HEt_sI6e_7--ARtfildhWnaim1eR5CAxPSZYhu5EOAC_1GrWfeai6A0vZOr1fLmqMoMMcEMrBTilAwz-ISsFRjmGgHBcyAfta7LHGa_8AGuSRARsuqvKHSmqXVWzWMSOXjMqQ5jRzblxZGzzKWJqGwaRbNwVA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+<span class="text-primary text-[10px] font-bold uppercase tracking-widest mb-1">Renovation</span>
+<h4 class="text-white text-xl font-bold">Heritage Loft Renovation</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1280px] mx-auto px-4 md:px-10 py-20 text-center">
+<div class="bg-[#1c2e17] dark:bg-[#1c2e17] rounded-3xl p-12 md:p-20 flex flex-col items-center gap-8 shadow-2xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary opacity-5 rounded-full -mr-32 -mt-32"></div>
+<h2 class="text-3xl md:text-5xl font-bold text-white max-w-[700px]">Interested in a specialized design for your project?</h2>
+<p class="text-lg text-white/70 max-w-[600px]">Our experts are ready to provide a custom quote tailored to your specific architectural or interior requirements.</p>
+<div class="flex flex-col sm:flex-row gap-5 mt-4 w-full justify-center">
+<button class="bg-primary text-[#111b0d] h-14 px-10 rounded-lg font-bold hover:scale-105 transition-all shadow-lg text-lg">
+                    Get a Quote Today
+                </button>
+<button class="border border-white/30 text-white h-14 px-10 rounded-lg font-bold hover:bg-white/10 transition-colors text-lg">
+                    Contact Sales
+                </button>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-[#eaf3e7] dark:border-[#2a3d24] bg-white dark:bg-background-dark py-16 px-4 md:px-10">
+<div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12">
+<div class="md:col-span-4 flex flex-col gap-6">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+<h2 class="text-xl font-bold text-[#111b0d] dark:text-white">Sow'N Spaces</h2>
+</div>
+<p class="text-base opacity-60 leading-relaxed max-w-[320px]">
+                Redefining modern living through sustainable architectural excellence and innovative interior design solutions.
+            </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-[#eaf3e7] dark:border-[#2a3d24] flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-xl">share</span></a>
+<a class="w-10 h-10 rounded-full border border-[#eaf3e7] dark:border-[#2a3d24] flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-xl">camera</span></a>
+<a class="w-10 h-10 rounded-full border border-[#eaf3e7] dark:border-[#2a3d24] flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-xl">mail</span></a>
+</div>
+</div>
+<div class="md:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-8">
+<div class="flex flex-col gap-5">
+<h4 class="font-bold text-sm tracking-wider uppercase opacity-40">Services</h4>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Residential Design</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Commercial Strategy</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Renovations</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Consultations</a>
+</div>
+<div class="flex flex-col gap-5">
+<h4 class="font-bold text-sm tracking-wider uppercase opacity-40">Company</h4>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Our Portfolio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About Us</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Design Process</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-5">
+<h4 class="font-bold text-sm tracking-wider uppercase opacity-40">Contact</h4>
+<p class="text-sm leading-relaxed opacity-60">
+                    123 Design Avenue,<br/>
+                    Suite 400, Creative District<br/>
+                    San Francisco, CA 94103
+                </p>
+<a class="text-sm font-bold text-primary underline" href="mailto:hello@sownspaces.com">hello@sownspaces.com</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto mt-16 pt-8 border-t border-[#eaf3e7] dark:border-[#2a3d24] flex flex-col md:flex-row justify-between text-xs opacity-40 gap-4">
+<p>© 2024 Sow'N Spaces Architecture. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:underline" href="#">Privacy Policy</a>
+<a class="hover:underline" href="#">Terms of Service</a>
+<a class="hover:underline" href="#">Cookie Settings</a>
+</div>
+</div>
+</footer>
+
+</body></html>

@@ -1,0 +1,35 @@
+# Node.js dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+
+# Generated CSS/JS (optional, if your workflow generates from SCSS)
+css/*.css
+js/*.js
+
+# Optional: exclude package lock if not needed
+package-lock.json
+yarn.lock
+
+# Ignore any other local temp files
+*.tmp
+*.temp

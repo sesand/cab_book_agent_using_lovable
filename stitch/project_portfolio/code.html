@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Project Portfolio | Sow'N Spaces</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#42d411",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111b0d] dark:text-white min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-primary/10 px-10 py-3 bg-background-light dark:bg-background-dark sticky top-0 z-50">
+<div class="flex items-center gap-4 text-[#111b0d] dark:text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+</div>
+<h2 class="text-[#111b0d] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Sow'N Spaces</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-[#111b0d] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-[#111b0d] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-[#111b0d] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">About</a>
+<a class="text-[#111b0d] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-[#111b0d] text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-all">
+<span class="truncate">Inquiry</span>
+</button>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1 px-6">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3 mb-8">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-[#111b0d] dark:text-white text-5xl font-black leading-tight tracking-[-0.033em]">Featured Portfolio</p>
+<p class="text-[#5f9a4c] dark:text-primary/80 text-lg font-normal leading-normal max-w-2xl">Exploring the intersection of sustainable modern architecture and hyper-functional interior design tailored for contemporary living.</p>
+</div>
+</div>
+<!-- Chips / Filter -->
+<div class="flex gap-3 mb-8 flex-wrap">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-6 font-semibold transition-all">
+<span>All Projects</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-white/10 text-[#111b0d] dark:text-white px-6 font-medium hover:bg-primary/20 transition-all">
+<span>Residential</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-white/10 text-[#111b0d] dark:text-white px-6 font-medium hover:bg-primary/20 transition-all">
+<span>Commercial</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-white/10 text-[#111b0d] dark:text-white px-6 font-medium hover:bg-primary/20 transition-all">
+<span>Interior Design</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-white/10 text-[#111b0d] dark:text-white px-6 font-medium hover:bg-primary/20 transition-all">
+<span>Sustainable</span>
+</button>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-[4/5] overflow-hidden cursor-pointer" data-alt="Modern minimalist villa with large glass windows and pool" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAK_-mpbEjU5pgUzv6cxYc2hQJ_OC5IcdcSpi4zit-YRuKdBwVurz2KOczvhVVmCbT5uOxCVSPZ6vCeTZuMq8iO5aWvsuFJs0saaV3b15OZy-EEFubXxDyx-4HUNB6FIfhyDgPHCzki8dGm31QetfwaCQ35kQSco4gGM6NWVkbPUq77ov-utHzaLub4Kvq2h2T41QQ8GT3uW44C8KcvwCYSzlWdP1jaYa2puioL1EDKWDkPNaKFFS71zw7CvEEpwwBtdMaVS-TOLA");'>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="relative z-10 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-2 block">Residential</span>
+<p class="text-white text-2xl font-bold leading-tight line-clamp-2">Lakeside Zen Villa</p>
+<p class="text-white/70 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity">View Project Details →</p>
+</div>
+</div>
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-[4/5] overflow-hidden cursor-pointer" data-alt="Contemporary open plan office with plants and wood" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYuLJa3ZOkusSGUrsFDdfAyfz2DZF_LvqhDe1hG0syirEhaW4mBHHh_KGCEooAJe-BZWYt-LnndBLurh4XKFji1pOF6lUTR6OsF5UMb9a-pt0E728Mks100Lo1oHoU_uXqHLPVZE6J5Ap2LLzDf3OUfVJ7yZaYho00FK9pyvA8IX2g0R6_xD42Eq4DNcEZM_VMyFTHVgUdGcY4rSHSp_4yY0gJZwK6SoUb9iGcBKO21Zs4X81TbW0-0Y8jssIVrX-3gukLv2c4Lg");'>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="relative z-10 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-2 block">Commercial</span>
+<p class="text-white text-2xl font-bold leading-tight line-clamp-2">Nexus Tech Headquarters</p>
+<p class="text-white/70 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity">View Project Details →</p>
+</div>
+</div>
+<div class="group relative bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-6 aspect-[4/5] overflow-hidden cursor-pointer" data-alt="Industrial loft apartment with exposed brick and metal" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD8AcyLIOzYLWpi9kLPACrDpQ3pgjCKAYeDqT39lo2MvVl5UrMjjP3nEhuovYA6DRbnf2xghIOg10JPKCtL7wsAaVEVBKIeVCDVsY5Vo3XF0otQe_tHrxbNnHskKffwNjn43WN3vw5Ld5tn94VDgmidJkOVWw6iBGkwhe0G1Pzo0kP1OvzhtBaekz2T8slIJMUERPIcKf30uR-cAhWflB1HZAyZxQT0dO57Q0ttMmkhYUWGstPIdq8sHmAcJzjVLvmgaO4O5dKYOw");'>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="relative z-10 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-2 block">Interior</span>
+<p class="text-white text-2xl font-bold leading-tight line-clamp-2">The Foundry Penthouse</p>
+<p class="text-white/70 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity">View Project Details →</p>
+</div>
+</div>
+</div>
+<!-- Renovation Spotlight Section -->
+<div class="bg-white dark:bg-background-dark/50 rounded-2xl p-8 border border-primary/10 shadow-sm mb-16">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h2 class="text-[#111b0d] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Renovation Spotlight</h2>
+<p class="text-[#5f9a4c] font-medium mt-1">Transforming the old into the extraordinary.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 rounded-full border border-primary/20 hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-2 rounded-full border border-primary/20 hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Before/After Slider Component (Visual Mockup) -->
+<div class="relative w-full aspect-[21/9] rounded-xl overflow-hidden group">
+<div class="absolute inset-0 grid grid-cols-2 h-full">
+<!-- After Image -->
+<div class="relative h-full bg-cover bg-center" data-alt="Renovated modern kitchen with sleek marble island" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtTexkQ7Fo8MZfVUS4cnDUqe2uR9Yiwj9clvtq6YrGqWcG5co4Gz_yQpys4NOoQHBRO3k8QqHfM9pkOcqCuqmaXHOe5LIWiatxQkBdKch_4yE7p1TXu6DPx4XFOJ1Zly3zM9JA7v5dR5zPEqYGM0ZFTdjsXdjE3ar0lfmpqEsL_QitrH_y6PieOWdb9tKRuiluE8FYdzfOzatnHhPo4mVaCEiQG_exSDXKk0G_vgsQDu_1CvJC9wsxulCRCNYbW3U_r6Hl9kTcGQ');">
+<div class="absolute top-4 left-4 bg-primary px-3 py-1 rounded text-white text-xs font-bold uppercase tracking-wider">After</div>
+</div>
+<!-- Before Image (Mockup for right side of slider) -->
+<div class="relative h-full bg-cover bg-center border-l-4 border-white" data-alt="Old dated kitchen with dark wood cabinets" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIfP97PhoGtL4FCS1PXXaHdJySWxEnXrLBvAg8HMOVczYNMMD_Cu_G0F9rli8P6uI8bZ6PS4QMdTdW9I_heRVGXdD7o1oQhGQBZfymCatKDbNNfQSeDCTV_qD0E4EVO9rak4TbbOdhNn5graFimZw1SOarNqFNNZVHDUOM8YMGu7zC0Z94kYan2tcuivXpbmvnT38PPWKqL_H_mnWWeO68_FbF7jFHZhIyTeHcL8AnAFGwgOSnEbLpEmOPwWPlqbqAl04fUO31Fg');">
+<div class="absolute top-4 right-4 bg-gray-800 px-3 py-1 rounded text-white text-xs font-bold uppercase tracking-wider">Before</div>
+</div>
+</div>
+<!-- Slider Handle -->
+<div class="absolute inset-y-0 left-1/2 -ml-0.5 w-1 bg-white shadow-2xl flex items-center justify-center">
+<div class="size-10 bg-white rounded-full shadow-xl flex items-center justify-center cursor-ew-resize">
+<span class="material-symbols-outlined text-gray-800">unfold_more</span>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6 p-6 bg-black/40 backdrop-blur-md rounded-lg flex justify-between items-center text-white">
+<div>
+<h3 class="text-xl font-bold">Chelsea Victorian Revitalization</h3>
+<p class="text-sm opacity-80">Complete gut renovation focusing on open circulation and natural light.</p>
+</div>
+<button class="px-6 py-2 bg-primary text-[#111b0d] rounded-lg font-bold text-sm">Case Study</button>
+</div>
+</div>
+</div>
+<!-- More Projects Section -->
+<div class="mb-20">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-[#111b0d] dark:text-white text-2xl font-bold">Latest Studio Works</h2>
+<a class="text-primary font-bold hover:underline flex items-center gap-1" href="#">
+                                View Full Archive <span class="material-symbols-outlined text-sm">arrow_outward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="group relative aspect-square rounded-lg overflow-hidden cursor-pointer" data-alt="Modern minimal bedroom design">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Minimalist cozy bedroom with white linen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFQ4eBOKvJ4XCFfVw2mnzJKxOykpQllvghBlj4AaewHhe3t9Oc-2KEDtzidWLRCJcJK9pLFEbgmY5HQbT-TKWmTz5s7VvWRz-Be8_nYNFvfCLDw8iml2rKg642Aoi7NT7VBsQVkApfEiV7IboR42tE7WX0ghgklX6X0xRlNTEvuNtvB403ku86uSeUpNkEUI8_DnrjYTa55ENaYU7T-gJruiwpaHr9KeCi_TgWkE2OT4MBOJUVH60JJUR_b_66tKMa_nFbV6hIew"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<p class="text-white font-bold">Willow Creek</p>
+</div>
+</div>
+<div class="group relative aspect-square rounded-lg overflow-hidden cursor-pointer" data-alt="Sleek modern bathroom with stone walls">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Luxury bathroom with freestanding tub" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4d2K9eqIlnsQSCstzOO4GAzOOJ_fjFwdLaRfncwM7GglBi1uXwErWjl8qRk2HJ5TyPqKjT1n1-Y9Wb6-jWbnpgjb5gIc1clmyfqkz704ol-7ZH3RukhKVDqlJUybktqmS-t05J7583KdNa4leAIVO3sXrcx09tNlB8fmKT3C73LZuCyAuIDKlqMH3SY-Q-xrHd1eIMQsQNvDervCjh_6AIGa1UdDQ7Sq-Lf8dhfHrCUaQk_5usXJWAesffWnUQjZAfMDUrC-eug"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<p class="text-white font-bold">The Obsidian</p>
+</div>
+</div>
+<div class="group relative aspect-square rounded-lg overflow-hidden cursor-pointer" data-alt="Cozy library area with bookshelves">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Reading nook with floor to ceiling bookshelves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHgkduTZx2dQjMXmXOzOTq3XFDT9F8nGatyJ0ZfoV80epgghwGZlU3vK6qbcFJjF-la0eGX0IF3P3vlR1eBonB__J7MWrNoBbh58rfUsnjTF-W5aPpxTzWjlA9WI-J_23aJy8vrDl5S2-PiPC_RQK9sSsLfdOfMM1FVKzCThV4nDCXLNh5XtJcgZkfd8G0k5xa4rXe-35rgeGHPLKXCa4QScnqJKQSoy9vNPo419NXAvFQXvVuKyXYITiOFJWRSqa6cXDx68G8Gg"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<p class="text-white font-bold">Bibliotheque House</p>
+</div>
+</div>
+<div class="group relative aspect-square rounded-lg overflow-hidden cursor-pointer" data-alt="Outdoor patio area with modern seating">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Terrace with garden views and modern furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3W8enoV7WhqM0FTqWrCYvJLEiqsooK8MQUaOzej-btWwCjlN8dDCnxqlyXtJa98Fpb-H_ptgyZNUsYFKlytxrFN6KbAMdrzsm1M8cB-IamHvMmo2aH5hIRM7t-A4SVJUWM07nSP-mKeEjFqaIEZgezVqwNf8sUyrGTYmDRQAE63Y1u5ybCnjK9cz41qCkdk8sjXt4yRl3xflz5NzaMhSREjn3pfIyNA_cO7QeWMxiy-SaLK9oLaONBaTdJeAo34EI2pjK6kjbYA"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<p class="text-white font-bold">Skyline Terrace</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Simple Footer -->
+<footer class="border-t border-primary/10 py-10 px-10 bg-white dark:bg-background-dark/80">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">architecture</span>
+<span class="font-bold text-[#111b0d] dark:text-white">Sow'N Spaces Architecture</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">© 2024 Sow'N Spaces. All rights reserved.</p>
+<div class="flex gap-4">
+<a class="p-2 bg-primary/10 rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+<a class="p-2 bg-primary/10 rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">photo_camera</span></a>
+<a class="p-2 bg-primary/10 rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">mail</span></a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

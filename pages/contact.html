@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Sow'N Spaces</title>
+  <meta name="description" content="Contact Sow'N Spaces for architectural consultation and project inquiries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div>
+      <div class="eyebrow">Loading</div>
+      <div class="title" style="font-size:2rem;">Sow'N Spaces</div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-include="../components/header.html"></div>
+
+  <main id="main">
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <div class="eyebrow">Contact</div>
+          <h1 class="title">Start a conversation with our studio.</h1>
+          <p class="subtitle">Tell us about your project goals, timelines, and location. We respond within 1-2 business days.</p>
+          <div style="margin-top:24px; display:grid; gap:10px;">
+            <div><strong>Support Office:</strong> Sow'N Spaces</div>
+            <div>Saibaba Colony</div>
+            <div>Coimbatore, Tamilnadu, India 641011</div>
+          </div>
+          <div class="card" style="margin-top:24px;">
+            <strong>Support</strong>
+            <div class="helper">Use the contact form and we will respond within 1-2 business days.</div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <h2 style="margin-top:0;">Project Intake</h2>
+          <form data-contact-form>
+            <div class="form-grid">
+              <div>
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+            </div>
+            <div style="margin-top:16px;">
+              <label for="service">Service Interest</label>
+              <select id="service" name="service">
+                <option>Residential Architecture</option>
+                <option>Commercial Design</option>
+                <option>Hospitality</option>
+                <option>Renovation</option>
+              </select>
+            </div>
+            <div style="margin-top:16px;">
+              <label for="budget">Estimated Budget</label>
+              <select id="budget" name="budget">
+                <option>$150k - $350k</option>
+                <option>$350k - $800k</option>
+                <option>$800k - $2M</option>
+                <option>$2M+</option>
+              </select>
+            </div>
+            <div style="margin-top:16px;">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <div class="form-error" role="alert"></div>
+            <button class="btn" type="submit" style="margin-top:16px;">Submit Inquiry</button>
+            <div class="helper" style="margin-top:12px;">By submitting, you agree to our privacy policy.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="eyebrow">Visit Us</div>
+        <h2 class="title">Studio location</h2>
+        <div class="hero-card" style="min-height:320px;">
+          <div class="hero-media" data-bg="/assets/images/contact-1.png"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <div>
+              <div class="badge">San Francisco</div>
+              <h3 style="font-family:'Cormorant Garamond', serif; font-size:2rem;">Market Street Studio</h3>
+              <p style="opacity:0.85;">Schedule an appointment for a studio walkthrough.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="../components/footer.html"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>
+

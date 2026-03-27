@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Get a Quote | Sow'N Spaces</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#42d411",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .step-active {
+            @apply text-primary border-primary;
+        }
+        .step-complete {
+            @apply text-primary bg-primary/10 border-primary;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111b0d] dark:text-white transition-colors duration-300 min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-solid border-[#eaf3e7] dark:border-[#2a3d24]">
+<div class="max-w-[1280px] mx-auto px-4 lg:px-10 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Sow'N Spaces</h2>
+</div>
+<div class="flex items-center gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<button class="bg-primary text-[#111b0d] px-5 py-2 rounded-lg text-sm font-bold hover:opacity-90 transition-opacity">
+                Book Consultation
+            </button>
+</div>
+</div>
+</header>
+<main class="flex-grow max-w-[1280px] mx-auto w-full px-4 md:px-10 py-10 lg:py-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<aside class="lg:col-span-4 flex flex-col gap-8">
+<div class="flex flex-col gap-4">
+<h1 class="text-4xl font-black tracking-tight leading-tight">Tell us about your project</h1>
+<p class="text-lg opacity-70">Fill out this form to receive a preliminary quote and consultation schedule. Our experts review every detail of your vision.</p>
+</div>
+<div class="p-6 bg-white dark:bg-[#1c2e17] rounded-xl border border-[#d5e7cf] dark:border-[#2a3d24] shadow-sm">
+<h4 class="font-bold mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">help_outline</span>
+                    Need Assistance?
+                </h4>
+<p class="text-sm opacity-70 mb-4">Our design consultants are available for immediate questions regarding the quoting process.</p>
+<a class="text-primary font-bold text-sm hover:underline inline-flex items-center gap-1" href="#contact-page">
+                    Contact Us
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="hidden lg:block space-y-4 opacity-50">
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined">verified</span>
+<span>Expert architectural review</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined">schedule</span>
+<span>24-hour response time</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined">lock</span>
+<span>Secure &amp; confidential</span>
+</div>
+</div>
+</aside>
+<div class="lg:col-span-8">
+<div class="mb-12">
+<div class="flex items-center justify-between mb-4">
+<span class="text-sm font-bold text-primary">Step 2 of 4: Project Scope</span>
+<span class="text-sm font-medium opacity-50">50% Complete</span>
+</div>
+<div class="w-full h-2 bg-[#eaf3e7] dark:bg-[#2a3d24] rounded-full overflow-hidden">
+<div class="h-full bg-primary transition-all duration-500" style="width: 50%;"></div>
+</div>
+<div class="flex justify-between mt-6">
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full border-2 flex items-center justify-center border-primary bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-wider opacity-60">Personal</span>
+</div>
+<div class="flex-grow h-[2px] mt-5 bg-primary mx-2"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full border-2 flex items-center justify-center border-primary bg-primary text-[#111b0d] font-bold">
+                            2
+                        </div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary">Scope</span>
+</div>
+<div class="flex-grow h-[2px] mt-5 bg-[#eaf3e7] dark:bg-[#2a3d24] mx-2"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full border-2 flex items-center justify-center border-[#d5e7cf] dark:border-[#2a3d24] text-gray-400">
+                            3
+                        </div>
+<span class="text-[10px] font-bold uppercase tracking-wider opacity-40">Timeline</span>
+</div>
+<div class="flex-grow h-[2px] mt-5 bg-[#eaf3e7] dark:bg-[#2a3d24] mx-2"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full border-2 flex items-center justify-center border-[#d5e7cf] dark:border-[#2a3d24] text-gray-400">
+                            4
+                        </div>
+<span class="text-[10px] font-bold uppercase tracking-wider opacity-40">Review</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-[#1c2e17] rounded-2xl border border-[#d5e7cf] dark:border-[#2a3d24] shadow-xl p-8 md:p-12">
+<form class="space-y-8">
+<div class="space-y-6">
+<h3 class="text-2xl font-bold">Define your project requirements</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-80" for="project-type">Project Type</label>
+<select class="form-select rounded-lg border-[#d5e7cf] dark:border-[#2a3d24] bg-background-light dark:bg-[#152210] focus:ring-primary focus:border-primary" id="project-type">
+<option>Residential Construction</option>
+<option>Commercial Interior</option>
+<option>Home Renovation</option>
+<option>Sustainable Landscaping</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-80" for="budget">Estimated Budget</label>
+<select class="form-select rounded-lg border-[#d5e7cf] dark:border-[#2a3d24] bg-background-light dark:bg-[#152210] focus:ring-primary focus:border-primary" id="budget">
+<option>$50k - $100k</option>
+<option>$100k - $250k</option>
+<option>$250k - $500k</option>
+<option>$500k+</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-80">Design Services Required</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="flex items-center gap-3 p-4 border border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg cursor-pointer hover:bg-primary/5 transition-colors">
+<input checked="" class="form-checkbox rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium">Architectural Planning</span>
+</label>
+<label class="flex items-center gap-3 p-4 border border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="form-checkbox rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium">Interior Design</span>
+</label>
+<label class="flex items-center gap-3 p-4 border border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="form-checkbox rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium">Site Analysis</span>
+</label>
+<label class="flex items-center gap-3 p-4 border border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg cursor-pointer hover:bg-primary/5 transition-colors">
+<input checked="" class="form-checkbox rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium">Project Management</span>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-80" for="details">Additional Details (Optional)</label>
+<textarea class="form-textarea rounded-lg border-[#d5e7cf] dark:border-[#2a3d24] bg-background-light dark:bg-[#152210] focus:ring-primary focus:border-primary" id="details" placeholder="Describe your vision, any specific constraints, or inspiration..." rows="4"></textarea>
+</div>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-[#eaf3e7] dark:border-[#2a3d24]">
+<button class="w-full sm:w-auto flex items-center justify-center gap-2 text-sm font-bold px-8 py-4 rounded-lg border-2 border-[#111b0d] dark:border-white hover:bg-[#111b0d] hover:text-white dark:hover:bg-white dark:hover:text-[#111b0d] transition-all" type="button">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+                            Back to Previous
+                        </button>
+<button class="w-full sm:w-auto flex items-center justify-center gap-2 bg-primary text-[#111b0d] px-12 py-4 rounded-lg text-lg font-black hover:scale-[1.02] active:scale-[0.98] transition-all shadow-lg shadow-primary/20" type="submit">
+                            Continue
+                            <span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+<div class="mt-8 flex flex-wrap justify-center gap-8 opacity-40">
+<div class="flex items-center gap-2 grayscale brightness-0 dark:brightness-200">
+<span class="material-symbols-outlined">shield_moon</span>
+<span class="font-bold text-xs uppercase tracking-widest">Privacy First</span>
+</div>
+<div class="flex items-center gap-2 grayscale brightness-0 dark:brightness-200">
+<span class="material-symbols-outlined">award_star</span>
+<span class="font-bold text-xs uppercase tracking-widest">Award Winning Firm</span>
+</div>
+<div class="flex items-center gap-2 grayscale brightness-0 dark:brightness-200">
+<span class="material-symbols-outlined">eco</span>
+<span class="font-bold text-xs uppercase tracking-widest">Eco Certified</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-[#eaf3e7] dark:border-[#2a3d24] py-12 px-4 md:px-10">
+<div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between gap-10">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined">architecture</span>
+<h2 class="text-lg font-bold text-[#111b0d] dark:text-white">Sow'N Spaces</h2>
+</div>
+<p class="text-sm opacity-60 max-w-[300px]">Architectural excellence and innovative interior design for the modern world.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-10">
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-sm">Services</h4>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Residential</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Commercial</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Renovations</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-sm">Company</h4>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">About Us</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Portfolio</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-sm">Connect</h4>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Instagram</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">LinkedIn</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#contact-page">Contact</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto mt-12 pt-8 border-t border-[#eaf3e7] dark:border-[#2a3d24] flex flex-col md:flex-row justify-between text-xs opacity-40 gap-4">
+<p>© 2024 Sow'N Spaces Architecture. All rights reserved.</p>
+<div class="flex gap-6">
+<a href="#">Privacy Policy</a>
+<a href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+
+</body></html>

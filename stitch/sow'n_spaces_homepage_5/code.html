@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - Sow'N Spaces</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#42d411",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152210",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.btn-success-state:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111b0d] dark:text-white transition-colors duration-300 min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-solid border-[#eaf3e7] dark:border-[#2a3d24]">
+<div class="max-w-[1280px] mx-auto px-4 lg:px-10 py-3 flex items-center justify-between">
+<a class="flex items-center gap-3 group transition-opacity hover:opacity-80" href="#">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Sow'N Spaces</h2>
+</a>
+<div class="flex items-center gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors text-primary" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-[#111b0d] px-5 py-2 rounded-lg text-sm font-bold hover:opacity-90 transition-opacity">
+                Book Consultation
+            </button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<section class="max-w-[1280px] mx-auto px-4 md:px-10 py-12 md:py-20">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<div class="flex flex-col gap-10">
+<div class="flex flex-col gap-4">
+<h1 class="text-4xl md:text-6xl font-black leading-tight tracking-[-0.033em]">
+                        Let's build something <span class="text-primary">extraordinary</span> together.
+                    </h1>
+<p class="text-lg md:text-xl opacity-70 max-w-[500px]">
+                        Whether you have a specific vision or just a seed of an idea, we're here to help it grow into a space you love.
+                    </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<a class="group flex flex-col gap-4 p-8 rounded-2xl bg-white dark:bg-[#1c2e17] border border-[#d5e7cf] dark:border-[#2a3d24] shadow-sm hover:shadow-md hover:border-primary transition-all" href="https://wa.me/#">
+<div class="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</div>
+<div>
+<h3 class="font-bold text-xl">WhatsApp</h3>
+<p class="text-sm opacity-60">Instant messaging for quick queries</p>
+<span class="text-primary text-sm font-bold mt-2 inline-block">+1 (555) 000-0000</span>
+</div>
+</a>
+<a class="group flex flex-col gap-4 p-8 rounded-2xl bg-white dark:bg-[#1c2e17] border border-[#d5e7cf] dark:border-[#2a3d24] shadow-sm hover:shadow-md hover:border-primary transition-all" href="mailto:hello@sownspaces.com">
+<div class="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">mail</span>
+</div>
+<div>
+<h3 class="font-bold text-xl">Email</h3>
+<p class="text-sm opacity-60">Detailed project brief &amp; proposals</p>
+<span class="text-primary text-sm font-bold mt-2 inline-block">hello@sownspaces.com</span>
+</div>
+</a>
+</div>
+<div class="flex flex-col gap-6 pt-6 border-t border-[#eaf3e7] dark:border-[#2a3d24]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="text-sm opacity-80">123 Architectural Way, Design District, NY 10001</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="text-sm opacity-80">Mon — Fri: 9:00 AM - 6:00 PM</p>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-[#1c2e17] p-8 md:p-12 rounded-2xl border border-[#d5e7cf] dark:border-[#2a3d24] shadow-xl">
+<form class="flex flex-col gap-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">First Name</label>
+<input class="bg-background-light dark:bg-[#152210] border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg focus:ring-primary focus:border-primary transition-all" placeholder="John" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">Last Name</label>
+<input class="bg-background-light dark:bg-[#152210] border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg focus:ring-primary focus:border-primary transition-all" placeholder="Doe" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">Email Address</label>
+<input class="bg-background-light dark:bg-[#152210] border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg focus:ring-primary focus:border-primary transition-all" placeholder="john@example.com" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">Project Type</label>
+<select class="bg-background-light dark:bg-[#152210] border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg focus:ring-primary focus:border-primary transition-all">
+<option>Residential Design</option>
+<option>Commercial Space</option>
+<option>Renovation</option>
+<option>Consultation</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold opacity-70">Message</label>
+<textarea class="bg-background-light dark:bg-[#152210] border-[#d5e7cf] dark:border-[#2a3d24] rounded-lg focus:ring-primary focus:border-primary transition-all" placeholder="Tell us about your project..." rows="4"></textarea>
+</div>
+<div class="pt-4">
+<button class="btn-success-state w-full bg-primary text-[#111b0d] py-4 rounded-xl font-bold text-lg hover:opacity-90 shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all" type="submit">
+<span>Send Message</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+<p class="text-center text-xs opacity-40 mt-4">We typically respond within 24 hours.</p>
+</div>
+</form>
+</div>
+</div>
+</section>
+<section class="max-w-[1280px] mx-auto px-4 md:px-10 pb-20">
+<div class="relative w-full h-[400px] rounded-2xl overflow-hidden bg-gray-200 dark:bg-[#1c2e17] border border-[#d5e7cf] dark:border-[#2a3d24]">
+<img alt="Office Location Map View" class="w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGyJsQmp1-6r0W-K2cFea-ky83j0a_hZbhnc3ELnnRJXu7hHPypaXX0l3S71dmA9SYluDw4I2Vcw1binrzS3cFbAmoL-56uxqa5Do_lZziTl0CDNOd90Bx5ihJnwEK9PriTGUMrlKPt0iinMS3cS6SNcQviM_jmNb1LLdfI8Om7m6nBBOlvELHfWQTBxL6Dwtj0TsGICD1Yo4t5xLZuiFiJfi9-dszRGS6yEH9gfL4TCcwYK-BG-9Rv6GeiMECqkSWZwKSyaRQOA"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-white dark:bg-background-dark p-6 rounded-xl shadow-2xl flex flex-col items-center gap-2">
+<div class="w-10 h-10 bg-primary text-[#111b0d] rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<span class="font-bold">Our Design Studio</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-[#eaf3e7] dark:border-[#2a3d24] py-12 px-4 md:px-10 mt-auto">
+<div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between gap-10">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined">architecture</span>
+<h2 class="text-lg font-bold text-[#111b0d] dark:text-white">Sow'N Spaces</h2>
+</div>
+<p class="text-sm opacity-60 max-w-[300px]">Architectural excellence and innovative interior design for the modern world.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-10">
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-sm">Services</h4>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Residential</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Commercial</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Renovations</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-sm">Company</h4>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">About Us</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Portfolio</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-sm">Connect</h4>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Instagram</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">LinkedIn</a>
+<a class="text-sm opacity-60 hover:opacity-100" href="#">Contact</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto mt-12 pt-8 border-t border-[#eaf3e7] dark:border-[#2a3d24] flex flex-col md:flex-row justify-between text-xs opacity-40 gap-4">
+<p>© 2024 Sow'N Spaces Architecture. All rights reserved.</p>
+<div class="flex gap-6">
+<a href="#">Privacy Policy</a>
+<a href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+
+</body></html>

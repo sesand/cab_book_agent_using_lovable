@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Sow'N Spaces</title>
+  <meta name="description" content="Explore Sow'N Spaces project portfolio across residential, hospitality, workplace, and renovation design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div>
+      <div class="eyebrow">Loading</div>
+      <div class="title" style="font-size:2rem;">Sow'N Spaces</div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-include="../components/header.html"></div>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow">Portfolio</div>
+        <h1 class="title">A curated selection of built environments.</h1>
+        <p class="subtitle">Each project balances contextual sensitivity, high-performing materials, and a distinct architectural narrative.</p>
+        <div class="tag-group" data-filter>
+          <button class="tag active" type="button" data-value="all">All</button>
+          <button class="tag" type="button" data-value="residential">Residential</button>
+          <button class="tag" type="button" data-value="commercial">Commercial</button>
+          <button class="tag" type="button" data-value="hospitality">Hospitality</button>
+          <button class="tag" type="button" data-value="renovation">Renovation</button>
+        </div>
+        <div class="grid grid-3">
+          <article class="portfolio-item reveal" data-category="residential">
+            <div class="media" data-bg="/assets/images/portfolio-1.png"></div>
+            <div class="overlay"></div>
+            <div class="content">
+              <strong>The Oak Residence</strong>
+              <div class="helper">San Francisco, CA</div>
+            </div>
+          </article>
+          <article class="portfolio-item reveal" data-category="commercial">
+            <div class="media" data-bg="/assets/images/hero-2.png"></div>
+            <div class="overlay"></div>
+            <div class="content">
+              <strong>Lumina Office Hub</strong>
+              <div class="helper">Berlin, Germany</div>
+            </div>
+          </article>
+          <article class="portfolio-item reveal" data-category="renovation">
+            <div class="media" data-bg="/assets/images/hero-3.png"></div>
+            <div class="overlay"></div>
+            <div class="content">
+              <strong>Heritage Loft Renovation</strong>
+              <div class="helper">London, UK</div>
+            </div>
+          </article>
+          <article class="portfolio-item reveal" data-category="hospitality">
+            <div class="media" data-bg="/assets/images/services-1.png"></div>
+            <div class="overlay"></div>
+            <div class="content">
+              <strong>Desert Oasis Villa</strong>
+              <div class="helper">Dubai, UAE</div>
+            </div>
+          </article>
+          <article class="portfolio-item reveal" data-category="residential renovation">
+            <div class="media" data-bg="/assets/images/hero-1.png"></div>
+            <div class="overlay"></div>
+            <div class="content">
+              <strong>Vale House Renewal</strong>
+              <div class="helper">Napa Valley, CA</div>
+            </div>
+          </article>
+          <article class="portfolio-item reveal" data-category="commercial hospitality">
+            <div class="media" data-bg="/assets/images/contact-1.png"></div>
+            <div class="overlay"></div>
+            <div class="content">
+              <strong>Arcade Gallery</strong>
+              <div class="helper">New York, NY</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="../components/footer.html"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>
+
